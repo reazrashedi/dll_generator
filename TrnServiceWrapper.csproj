@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <RootNamespace>TrnServiceWrapper</RootNamespace>
+    <AssemblyName>TrnServiceWrapper</AssemblyName>
+    <OutputType>Library</OutputType>
+    <Platforms>x86;x64</Platforms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="src\DriverService.cs" />
+  </ItemGroup>
+
+</Project>
